@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sruthhi — Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724;
+      --card:#0b1220;
+      --muted:#9aa4b2;
+      --accent:#6ee7b7;
+      --glass: rgba(255,255,255,0.04);
+      --radius:14px;
+      color-scheme: dark;
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#081024 0%, #0f1724 100%);color:#e6eef6;line-height:1.5}
+    .container{max-width:1100px;margin:48px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:52px;height:52px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#34d399);display:flex;align-items:center;justify-content:center;color:#052124;font-weight:700}
+    nav a{color:var(--muted);text-decoration:none;margin-left:18px;font-weight:600}
+    nav a:hover{color:var(--accent)}
+
+    .hero{display:grid;grid-template-columns:1fr 380px;gap:32px;align-items:center;margin-top:36px}
+    .intro h1{font-size:clamp(28px,4vw,40px);margin:0 0 12px}
+    .intro p{color:var(--muted);margin:0 0 18px}
+    .cta{display:flex;gap:12px}
+    .btn{background:var(--accent);padding:10px 16px;border-radius:10px;color:#042021;text-decoration:none;font-weight:700}
+    .btn.secondary{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+
+    .card{background:var(--card);border-radius:var(--radius);padding:20px;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+    .profile{display:flex;flex-direction:column;align-items:center;text-align:center}
+    .avatar{width:220px;height:220px;border-radius:18px;background:linear-gradient(180deg,#0ea5a4 0%, #7dd3fc 100%);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:48px;color:#042021}
+    .quick{margin-top:14px;color:var(--muted);font-size:14px}
+
+    /* Projects / Grid */
+    section.projects{margin-top:30px}
+    .projects-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:12px}
+    .project{padding:14px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01))}
+    .project h3{margin:0 0 6px}
+    .project p{margin:0 0 10px;color:var(--muted);font-size:14px}
+    .tags{display:flex;gap:8px;flex-wrap:wrap}
+    .tag{font-size:12px;padding:6px 8px;border-radius:999px;background:var(--glass);color:var(--muted)}
+
+    /* Skills + Contact */
+    .two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px}
+    .skills ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:10px}
+    .skills li{background:rgba(255,255,255,0.03);padding:8px 12px;border-radius:8px;color:var(--muted);font-weight:600}
+
+    footer{margin-top:40px;text-align:center;color:var(--muted);font-size:14px}
+
+    /* Responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .projects-grid{grid-template-columns:1fr}
+      .two-col{grid-template-columns:1fr}
+    }
+
+    /* Simple form */
+    form input,form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+    form label{display:block;margin-bottom:6px;color:var(--muted);font-size:13px}
+    .form-row{margin-bottom:12px}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">SR</div>
+        <div>
+          <div style="font-weight:700">Sruthhi</div>
+          <div style="font-size:12px;color:var(--muted)">Web Developer • UI/UX • ML Enthusiast</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="intro">
+          <h1>Hi, I'm <span style="color:var(--accent)">Sruthhi</span>.</h1>
+          <p>I build clean, accessible web apps and prototypes. I enjoy turning ideas into delightful user experiences — with a pinch of automation and machine learning where it helps.</p>
+          <div class="cta">
+            <a class="btn" href="#projects">See my work</a>
+            <a class="btn secondary" href="mailto:youremail@example.com">Get in touch</a>
+          </div>
+
+          <div style="margin-top:22px;color:var(--muted);font-size:14px">Currently open to freelance & collaboration • Available for remote work</div>
+        </div>
+
+        <aside class="card profile">
+          <div class="avatar">SR</div>
+          <div class="quick">Frontend • HTML/CSS/JS • React • Spring Boot • ML</div>
+          <div style="margin-top:12px;display:flex;gap:8px">
+            <a class="btn" href="#contact" style="padding:8px 12px;font-size:14px">Contact</a>
+            <a class="btn secondary" href="#projects" style="padding:8px 12px;font-size:14px">Projects</a>
+          </div>
+        </aside>
+      </section>
+
+      <section id="about" style="margin-top:30px">
+        <div class="card">
+          <h2 style="margin-top:0">About me</h2>
+          <p style="color:var(--muted);margin-bottom:0">I'm a software developer focused on building responsive, user-centered web applications. I combine solid frontend skills with backend know-how (Java Spring Boot) and explore ML/AI tools to add smart features. I enjoy clean code, good typography, and delightful micro-interactions.</p>
+        </div>
+      </section>
+
+      <section id="projects" class="projects">
+        <h2 style="margin:6px 0 0">Selected projects</h2>
+        <div class="projects-grid">
+          <article class="project card">
+            <h3>Wanderly — Travel Booking</h3>
+            <p>Responsive travel booking UI with search, filters, and booking flow. Built with HTML/CSS/JS.</p>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JS</span>
+            </div>
+          </article>
+
+          <article class="project card">
+            <h3>Banking Dashboard</h3>
+            <p>Admin dashboard demonstrating transactions, charts and role-based views. Backend stubbed with JSON API.</p>
+            <div class="tags">
+              <span class="tag">React</span>
+              <span class="tag">Spring Boot</span>
+              <span class="tag">API</span>
+            </div>
+          </article>
+
+          <article class="project card">
+            <h3>Plant Care App</h3>
+            <p>Plant watering scheduler with notifications and simple ML-based plant recognition prototype.</p>
+            <div class="tags">
+              <span class="tag">Python</span>
+              <span class="tag">Flask</span>
+              <span class="tag">ML</span>
+            </div>
+          </article>
+
+          <article class="project card">
+            <h3>Portfolio Generator</h3>
+            <p>Small tool to generate static portfolio pages from JSON profiles — helpful for bootstrapping personal sites.</p>
+            <div class="tags">
+              <span class="tag">Node</span>
+              <span class="tag">Static</span>
+              <span class="tag">Automation</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" style="margin-top:22px">
+        <div class="two-col">
+          <div class="card skills">
+            <h3 style="margin-top:0">Skills</h3>
+            <ul>
+              <li>HTML & CSS</li>
+              <li>JavaScript (ES6+)</li>
+              <li>React</li>
+              <li>Tailwind / Responsive UI</li>
+              <li>Java • Spring Boot</li>
+              <li>Python • ML basics</li>
+              <li>SQL • REST APIs</li>
+            </ul>
+          </div>
+
+          <div class="card" id="contact">
+            <h3 style="margin-top:0">Contact</h3>
+            <p style="color:var(--muted);">Want to work together or have a question? Send a message — or email me directly at <a href="mailto:youremail@example.com">youremail@example.com</a>.</p>
+
+            <form onsubmit="handleSubmit(event)">
+              <div class="form-row">
+                <label for="name">Your name</label>
+                <input id="name" name="name" required />
+              </div>
+              <div class="form-row">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" required />
+              </div>
+              <div class="form-row">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+              </div>
+              <div style="display:flex;gap:8px">
+                <button class="btn" type="submit">Send message</button>
+                <a class="btn secondary" href="#" onclick="downloadResume(event)">Download Resume</a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <div>Made with ❤️ • © <span id="year"></span> Sruthhi</div>
+      </footer>
+    </main>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function handleSubmit(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+      if(!name||!email||!message){
+        alert('Please complete all fields.');
+        return;
+      }
+      // Simple mailto fallback — replace with form backend for production
+      const subject = encodeURIComponent('Portfolio contact from ' + name);
+      const body = encodeURIComponent(message + "\n\n— " + name + " (" + email + ")");
+      window.location.href = `mailto:youremail@example.com?subject=${subject}&body=${body}`;
+    }
+
+    function downloadResume(e){
+      e.preventDefault();
+      // Replace the URL with your resume file path
+      const resumeUrl = 'resume.pdf';
+      window.open(resumeUrl, '_blank');
+    }
+  </script>
+</body>
+</html>
